@@ -1,0 +1,67 @@
+.navigation-links {
+    color: #1B1B1B;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.big-nav {
+    background-color: #C4C5BA;
+}
+
+.main {
+    height: 100vh;
+    min-width: 100%;
+}
+
+.main main {
+    position: relative;
+    top: 100px;
+}
+
+.my-card {
+    min-height: 60%;
+    
+}
+
+.product-page {
+    padding: 10px;
+    margin: 0 auto;
+}
+
+.my-cards {
+    height:40%;
+    margin-bottom: 10px;
+}
+
+.card-title {
+    font-size: 1.4em;
+}
+
+.price {
+    position: absolute;
+    right: 11px;
+
+}
+
+.my-form {
+    padding: 20px;
+    max-width: 60vw;
+    margin: 100px auto;
+    height: 40vh;
+}
+
+.user-title {
+    color: white;
+}
+
+
+@media only screen and (max-width: 990px) {
+    .user-title {
+    margin-bottom: 20px;
+}
+
+}
